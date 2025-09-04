@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style=" background-attachment: gray;">
+    
+
+    <p>Imagen AVIF</p>
+    <img src="img/capitan-america.avif" alt="">
+    <img src="img/capitan-america.jpg" alt="">
+    <img src="img/captian-america3.jpg" alt="">
+    <img src="img/capitan-america4.png" alt="">
+    <img src="img/capitan-america5.webp" alt="">
+    <div class="cv-container">
+            <aside class="cv-sidebar">
+            <img src="Lily-Collins-Actress.webp" alt="Maryam Torres" class="cv-photo">
+            <h2>Maryam Torres</h2>
+            <p class="cv-title">Estudiante de Ingeniería en Sistemas</p>
+            <ul class="cv-contact">
+                <li><strong>Email:</strong> maryam.torres@email.com</li>
+                <li><strong>Tel:</strong> +34 600 123 456</li>
+                <li><strong>Ubicación:</strong> Madrid, España</li>
+            </ul>
+            <h3>Habilidades</h3>
+            <ul class="cv-skills">
+                <li>HTML, CSS, JavaScript</li>
+                <li>Python, Java</li>
+                <li>Trabajo en equipo</li>
+                <li>Resolución de problemas</li>
+            </ul>
+            <h3>Idiomas</h3>
+            <ul class="cv-languages">
+                <li>Español (Nativo)</li>
+                <li>Inglés (B2)</li>
+            </ul>
+        </aside>
+        <main class="cv-main">
+            <section>
+                <h3>Perfil</h3>
+                <p>
+                    Estudiante motivada de Ingeniería en Sistemas con interés en el desarrollo web y la resolución de problemas tecnológicos. Capaz de trabajar en equipo y aprender rápidamente nuevas tecnologías.
+                </p>
+            </section>
+            <section>
+                <h3>Educación</h3>
+                <div class="cv-education">
+                    <strong>Grado en Ingeniería en Sistemas</strong><br>
+                    Universidad Complutense de Madrid<br>
+                    2021 - Actualidad
+                </div>
+            </section>
+            <section>
+                <h3>Experiencia</h3>
+                <div class="cv-experience">
+                    <strong>Prácticas en Desarrollo Web</strong><br>
+                    Empresa XYZ<br>
+                    Jun 2023 - Sep 2023<br>
+                    <ul>
+                        <li>Desarrollo de páginas web responsivas.</li>
+                        <li>Colaboración en proyectos de equipo usando Git.</li>
+                    </ul>
+                </div>
+            </section>
+            <section>
+                <h3>Proyectos</h3>
+                <ul class="cv-projects">
+                    <li>
+                        <strong>Gestor de Tareas</strong> – Aplicación web para organizar tareas personales.
+                    </li>
+                    <li>
+                        <strong>Blog Personal</strong> – Blog desarrollado con HTML, CSS y JavaScript.
+                    </li>
+                </ul>
+            </section>
+        </main>
+    </div>
+    <style>
+    body {
+        background: #f4f6f8;
+        font-family: 'Segoe UI', Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+    .cv-container {
+        display: flex;
+        max-width: 900px;
+        margin: 40px auto;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+        overflow: hidden;
+    }
+    .cv-sidebar {
+        background: #2d3a4b;
+        color: #fff;
+        width: 280px;
+        padding: 32px 24px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .cv-photo {
+        width: 110px;
+        height: 110px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 18px;
+        border: 4px solid #fff;
+    }
+    .cv-title {
+        font-size: 1.1em;
+        color: #b0c4d6;
+        margin-bottom: 18px;
+    }
+    .cv-contact, .cv-skills, .cv-languages {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 18px 0;
+        font-size: 0.97em;
+    }
+    .cv-contact li {
+        margin-bottom: 7px;
+    }
+    .cv-skills li, .cv-languages li {
+        margin-bottom: 5px;
+    }
+    .cv-sidebar h3 {
+        margin: 18px 0 8px 0;
+        font-size: 1.05em;
+        color: #e0e6ed;
+        border-bottom: 1px solid #3c4a5e;
+        padding-bottom: 3px;
+    }
+    .cv-main {
+        flex: 1;
+        padding: 32px 36px;
+    }
+    .cv-main section {
+        margin-bottom: 28px;
+    }
+    .cv-main h3 {
+        color: #2d3a4b;
+        margin-bottom: 8px;
+        font-size: 1.15em;
+        border-bottom: 1px solid #e3e7ed;
+        padding-bottom: 3px;
+    }
+    .cv-education, .cv-experience {
+        margin-bottom: 12px;
+    }
+    .cv-projects {
+        list-style: disc inside;
+        padding-left: 0;
+    }
+    @media (max-width: 700px) {
+        .cv-container {
+            flex-direction: column;
+            max-width: 98vw;
+        }
+        .cv-sidebar {
+            width: 100%;
+            flex-direction: row;
+            align-items: flex-start;
+            padding: 18px;
+        }
+        .cv-main {
+            padding: 18px;
+        }
+    }
+    </style></aside>
+</body>
+</html>
